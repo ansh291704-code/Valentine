@@ -108,14 +108,20 @@
   ];
   let i = 0;
 
-  function moveNoButton() {
-    const x = Math.random() * 220;
-    const y = Math.random() * 60;
-    noBtn.style.left = x + "px";
-    noBtn.style.top = y + "px";
-    noBtn.innerText = messages[i % messages.length];
-    i++;
-  }
+function moveNoButton() {
+  const padding = 20;
+
+  const maxX = window.innerWidth - noBtn.offsetWidth - padding;
+  const maxY = window.innerHeight - noBtn.offsetHeight - padding;
+
+  const x = Math.random() * maxX;
+  const y = Math.random() * maxY;
+
+  noBtn.style.left = x + "px";
+  noBtn.style.top = y + "px";
+  noBtn.innerText = messages[i % messages.length];
+  i++;
+}
 
   // Desktop
   noBtn.addEventListener("mouseover", moveNoButton);

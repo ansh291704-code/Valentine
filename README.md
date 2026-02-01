@@ -62,9 +62,10 @@
   #no {
     background: #eee;
     color: #333;
-    position: absolute;
-    left: 180px;
-    top: 10px;
+    position: fixed;
+    left: 50%;
+    top: 55%;
+    transform: translate(-50%, -50%);
   }
 
   .heart {
